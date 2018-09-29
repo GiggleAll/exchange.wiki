@@ -1,1 +1,1 @@
-EOS DEX
+Open Source EOS DEX to make EOS better.
